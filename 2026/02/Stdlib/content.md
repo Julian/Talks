@@ -1,7 +1,7 @@
 ---
 title: Python's Standard Library
 location: Columbia University PDL
-date: 2026/02/25
+date: 2026/09/30
 author: Julian Berman
 ---
 

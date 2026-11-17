@@ -2,7 +2,7 @@
 title: Git & GitHub
 sub_title: for Total Beginners
 location: Columbia University PDL
-date: 2026/2/18
+date: 2026/11/13
 author: Julian Berman
 ---
 
