@@ -2,7 +2,7 @@
 title: Packaging a Python Project
 sub_title: for the World
 location: Columbia University PDL
-date: 2026/04/10
+date: 2026/11/18
 author: Julian Berman
 ---
 
@@ -328,7 +328,7 @@ Transitive Dependencies
 <!-- column: 1 -->
 
 
-We added 1 package but got 7. Why?
+We added 1 package but got 5. Why?
 
 ```sh +exec
 /// cd ~/Desktop/pdldemo
